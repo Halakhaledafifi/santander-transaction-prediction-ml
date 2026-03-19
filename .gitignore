@@ -1,0 +1,62 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+.env/
+.venv/
+env/
+
+# =========================
+# Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Data (DO NOT upload datasets)
+# =========================
+data/raw/
+data/processed/*.csv
+data/processed/*.npy
+
+# =========================
+# Models (if you add later)
+# =========================
+models/
+*.pkl
+*.cbm
+*.model
+
+# =========================
+# Outputs (predictions & submissions)
+# =========================
+outputs/
+*.csv
+*.npy
+
+# =========================
+# System / OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Logs
+# =========================
+*.log
